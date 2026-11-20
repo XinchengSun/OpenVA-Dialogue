@@ -10,7 +10,7 @@
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Linux](https://img.shields.io/badge/Platform-Linux-FCC624?logo=linux&logoColor=111)](#已测试环境)
 
-[English](README.md) · [快速开始](#快速开始) · [工作原理](#工作原理) · [实测性能](#实测性能) · [部署文档](docs/deployment_zh-CN.md) · [定制说明](README_CUSTOMIZATION.md)
+[English](README.md) · [快速开始](#快速开始) · [工作原理](#工作原理) · [实测性能](#实测性能) · [部署文档](docs/deployment_zh-CN.md) · [定制说明](README_CUSTOMIZATION.md) · [Listener 数据集与权重](research/listener/README.md)
 
 </div>
 

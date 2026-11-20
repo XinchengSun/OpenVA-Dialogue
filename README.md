@@ -10,7 +10,7 @@
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Linux](https://img.shields.io/badge/Platform-Linux-FCC624?logo=linux&logoColor=111)](#tested-setup)
 
-[中文](README_zh-CN.md) · [Quick Start](#quick-start) · [Architecture](#how-it-works) · [Benchmarks](#measured-performance) · [Deployment](docs/deployment.md) · [Customization](README_CUSTOMIZATION.md)
+[中文](README_zh-CN.md) · [Quick Start](#quick-start) · [Architecture](#how-it-works) · [Benchmarks](#measured-performance) · [Deployment](docs/deployment.md) · [Customization](README_CUSTOMIZATION.md) · [Listener dataset and weights](research/listener/README.md)
 
 </div>
 

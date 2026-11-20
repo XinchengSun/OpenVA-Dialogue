@@ -1,0 +1,16 @@
+face_id,motion_model,seconds,seed,blink_events_050,deep_blink_events_055,large_mouth_seconds,one_frame_blink_events
+100505,original,126,44,29,25,0.88,11
+100505,self_history_1200,126,44,25,21,0.36,11
+100505,noisy_gt_history_1200,126,44,27,22,0.76,12
+10587,original,126,44,39,34,2.56,7
+10587,self_history_1200,126,44,39,36,0.04,8
+10587,noisy_gt_history_1200,126,44,33,31,2.36,1
+108806,original,126,44,37,34,18.68,4
+108806,self_history_1200,126,44,39,38,6.64,6
+108806,noisy_gt_history_1200,126,44,30,29,16.64,3
+110050,original,126,44,27,22,0.48,11
+110050,self_history_1200,126,44,22,14,0.16,10
+110050,noisy_gt_history_1200,126,44,26,20,0.48,10
+122211,original,126,44,28,24,0.0,6
+122211,self_history_1200,126,44,24,16,0.0,8
+122211,noisy_gt_history_1200,126,44,23,18,0.0,2
