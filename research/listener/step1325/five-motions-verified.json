@@ -1,0 +1,21 @@
+{
+  "faces": 5,
+  "seconds_per_face": 126,
+  "scene": "listener only",
+  "fps": 25,
+  "frozen_matches_old_idphoto_step1200": true,
+  "expected_noise_equal": true,
+  "unique_portrait_features": 5,
+  "common": {
+    "seed": 44,
+    "noise_sha256": "6b1fb8d094c259e965be156bd029ae44aa3567f0061dcbd038a78a0042e215a6",
+    "audio_sha256": "c99bf95e972579614a70882ab736c85e0da7ee0f2c8192c8f717d12b48617bc1",
+    "template_sha256": "c8bbcd22a996f9169962ba485d61ade7d9e7ebcd2ad81f6f819a16bdb1787c9d",
+    "frozen_sha256": "c6247f3819cdf613e76b07ec0bd3ffb3ebd6b02e36fb7519b527b0e12ca43077",
+    "checkpoint_sha256": "b91cc2df6f510d9b1c0cc783bed78662343b23aea92c61c11640cf0260aa5741",
+    "optimizer_step": 1325,
+    "inference_steps": 1,
+    "frames": 3150,
+    "warmup_exact": true
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "seconds_per_portrait": 126,
+  "total_seconds_per_model": 630,
+  "deep_blink_threshold": 0.55,
+  "wide_mouth_threshold_eye_width_fraction": 0.1,
+  "total": {
+    "original": {
+      "detected_frames": 15750,
+      "deep_blinks": 52,
+      "single_frame_deep_events": 32,
+      "wide_mouth_seconds": 0.92
+    },
+    "candidate": {
+      "detected_frames": 15750,
+      "deep_blinks": 37,
+      "single_frame_deep_events": 24,
+      "wide_mouth_seconds": 0.0
+    }
+  },
+  "portraits": [
+    {
+      "portrait": "01",
+      "original": {
+        "detected_frames": 3150,
+        "deep_blinks": 11,
+        "single_frame_deep_events": 6,
+        "wide_mouth_seconds": 0.12
+      },
+      "candidate": {
+        "detected_frames": 3150,
+        "deep_blinks": 7,
+        "single_frame_deep_events": 4,
+        "wide_mouth_seconds": 0.0
+      }
+    },
+    {
+      "portrait": "02",
+      "original": {
+        "detected_frames": 3150,
+        "deep_blinks": 6,
+        "single_frame_deep_events": 5,
+        "wide_mouth_seconds": 0.2
+      },
+      "candidate": {
+        "detected_frames": 3150,
+        "deep_blinks": 0,
+        "single_frame_deep_events": 0,
+        "wide_mouth_seconds": 0.0
+      }
+    },
+    {
+      "portrait": "03",
+      "original": {
+        "detected_frames": 3150,
+        "deep_blinks": 10,
+        "single_frame_deep_events": 7,
+        "wide_mouth_seconds": 0.0
+      },
+      "candidate": {
+        "detected_frames": 3150,
+        "deep_blinks": 9,
+        "single_frame_deep_events": 5,
+        "wide_mouth_seconds": 0.0
+      }
+    },
+    {
+      "portrait": "04",
+      "original": {
+        "detected_frames": 3150,
+        "deep_blinks": 14,
+        "single_frame_deep_events": 8,
+        "wide_mouth_seconds": 0.0
+      },
+      "candidate": {
+        "detected_frames": 3150,
+        "deep_blinks": 19,
+        "single_frame_deep_events": 13,
+        "wide_mouth_seconds": 0.0
+      }
+    },
+    {
+      "portrait": "05",
+      "original": {
+        "detected_frames": 3150,
+        "deep_blinks": 11,
+        "single_frame_deep_events": 6,
+        "wide_mouth_seconds": 0.6
+      },
+      "candidate": {
+        "detected_frames": 3150,
+        "deep_blinks": 2,
+        "single_frame_deep_events": 2,
+        "wide_mouth_seconds": 0.0
+      }
+    }
+  ]
+}

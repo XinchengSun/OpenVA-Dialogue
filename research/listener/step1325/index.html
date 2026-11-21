@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>五张新肖像 · Listener 对照</title>
+  <style>
+    :root { color-scheme: light; font-family: "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif; color: #1c201f; background: #f6f6f3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 1100px; margin: auto; padding: 28px clamp(12px, 3vw, 40px) 52px; }
+    h1 { margin: 0 0 8px; font-size: clamp(1.35rem, 3vw, 2rem); font-weight: 650; }
+    p { margin: 0; color: #48504d; }
+    figure { margin: 32px 0 0; }
+    figcaption { margin-bottom: 8px; font-weight: 600; }
+    video { display: block; width: 100%; aspect-ratio: 1024 / 560; object-fit: contain; background: #131514; border-radius: 6px; }
+    @media (max-width: 600px) { figure { margin-top: 20px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>五张新肖像 · Listener 对照</h1>
+    <p>左为原版 DyStream，右为第 1,325 步 listener。同一段 126 秒音频，种子 44，实时一步推理。</p>
+    <figure id="v01"><figcaption>肖像 01</figcaption><video src="videos/01.mp4" muted controls playsinline preload="metadata" aria-label="肖像 01 原版与本次 listener"></video></figure>
+    <figure id="v02"><figcaption>肖像 02</figcaption><video src="videos/02.mp4" muted controls playsinline preload="metadata" aria-label="肖像 02 原版与本次 listener"></video></figure>
+    <figure id="v03"><figcaption>肖像 03</figcaption><video src="videos/03.mp4" muted controls playsinline preload="metadata" aria-label="肖像 03 原版与本次 listener"></video></figure>
+    <figure id="v04"><figcaption>肖像 04</figcaption><video src="videos/04.mp4" muted controls playsinline preload="metadata" aria-label="肖像 04 原版与本次 listener"></video></figure>
+    <figure id="v05"><figcaption>肖像 05</figcaption><video src="videos/05.mp4" muted controls playsinline preload="metadata" aria-label="肖像 05 原版与本次 listener"></video></figure>
+  </main>
+  <script>
+    const videos = Array.from(document.querySelectorAll("video"));
+    let current = null;
+    let scheduled = false;
+    function updateVisible() {
+      scheduled = false;
+      const middle = window.innerHeight / 2;
+      let nearest = null;
+      let distance = Infinity;
+      for (const video of videos) {
+        const rect = video.getBoundingClientRect();
+        if (rect.bottom <= 0 || rect.top >= window.innerHeight) continue;
+        const next = Math.abs(rect.top + rect.height / 2 - middle);
+        if (next < distance) { nearest = video; distance = next; }
+      }
+      if (nearest === current) return;
+      if (current) current.pause();
+      current = nearest;
+      if (current) current.play().catch(() => {});
+    }
+    function queueUpdate() {
+      if (scheduled) return;
+      scheduled = true;
+      requestAnimationFrame(updateVisible);
+    }
+    for (const video of videos) {
+      video.addEventListener("play", () => {
+        if (current !== video && current) current.pause();
+        current = video;
+      });
+    }
+    window.addEventListener("scroll", queueUpdate, {passive: true});
+    window.addEventListener("resize", queueUpdate);
+    queueUpdate();
+  </script>
+</body>
+</html>
