@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-06",
+  "seconds": 120,
+  "fps": 25,
+  "display_frames": 3000,
+  "generated_frames": 3056,
+  "seed": 44,
+  "frame_slice": [
+    50,
+    3050
+  ],
+  "first_frame_mean_absolute_pixel_difference_from_crop": 15.399,
+  "noise_sha256": "75847f0f7a4774aaa1898590dff9552730bb47887a5eca93de670202014f18ea",
+  "frozen_motion_model_digest": "c6247f3819cdf613e76b07ec0bd3ffb3ebd6b02e36fb7519b527b0e12ca43077",
+  "inputs_sha256": {
+    "portrait": "0730410f8429c82a2eccdc425771fcd1e5c477c759a78b8ddda9071edf9c916e",
+    "source_audio": "c99bf95e972579614a70882ab736c85e0da7ee0f2c8192c8f717d12b48617bc1",
+    "prepared_audio": "6a86460969e79259480d204f3dad93abfe75e5c4339a30515154b6cf64167a99"
+  },
+  "outputs_sha256": {
+    "sr_portrait": "43faf4c27b2b0d1f0d189751e3982183c959b650d92c28ccf833847a940deda0",
+    "reference_crop": "8d55c67dc732d452f0a53a5764e930c51b240b907681cf6813f4611bf5f445bb",
+    "prepared_audio": "6a86460969e79259480d204f3dad93abfe75e5c4339a30515154b6cf64167a99",
+    "motion": "237078d3c1fd5e456783913228e5d06ae8dea36fcd1901cf8eabbf4b85e49ef9",
+    "video": "783e37863e12e0f99126df1ab58c8e496d24485b46fc300a43c9af87bde15889"
+  },
+  "weights_sha256": {
+    "listener": "c6e9d2e7cc82ff84a419d78d0c7ae85d56adb2540f147de24e5ec44209afc466",
+    "lia": "7cd9bd1f5bf537a646e024215c713d6221acbc4a110831364825d628379f9738",
+    "sr": "49fafd45f8fd7aa8d31ab2a22d14d91b536c34494a5cfe31eb5d89c2fa266abb",
+    "motion_base": "15baf05196834ca54b4da7c2c9fd372b572e650b1edd84cb5a92c4be1689f29b",
+    "lia_base": "a9f06f55912dfa12ea18d77315f1c1675c5f67669097db8f155b4a4d75f9d31d",
+    "wav2vec": "c34f9827b034a1b9141dbf6f652f8a60eda61cdf5771c9e05bfa99033c92cd96",
+    "landmarker": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+    "vgg": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0"
+  },
+  "runtime_sha256": {
+    "app.py": "b3cad1bd39ddc10783f780cd13555d82a71014d3c0753048b81f85bd5af321d0",
+    "dual_gpu_mic_realtime_ui_v8_playbuffer.py": "e3ff4ae35f1f229fa725bfa90d9ec67ad0a241523d4d680308402227cdc9307f",
+    "inference_memory.py": "06ab7b802d6a421d2748cce4948e9701ea8fe5f4035c17bd52a839861a307300",
+    "configs/motion_gen/sample.yaml": "f55979c63de6e7ac62c4a8e8d02dd759258af70935e60fb93655c93942aa793c",
+    "tools/visualization_0416/configs/head_animator_best_0506.yaml": "a09a605106121d4dd029ab9f3147ec79ad5a72b3b1619d82ea43a74cc6d1d7a8",
+    "model/motion_generation/motion_gen_gpt_flowmatching_addaudio_linear_twowavencoder.py": "bd0e84672ff53ab77c8a6129bdd25687fab89b925d07943fd81661d4cde80e8b"
+  }
+}
