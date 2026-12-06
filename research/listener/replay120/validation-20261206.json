@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-06",
+  "replay_commit": "5f62e91716987583f2b97f30b2f330670b9a554d",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "python": "3.12.3",
+  "ffmpeg": "7.0.2-static",
+  "duration_seconds": 120.0,
+  "display_frames": 3000,
+  "generated_frames": 3056,
+  "full_audio_and_video_decode": true,
+  "mp4_byte_identical": true,
+  "video_sha256": "783e37863e12e0f99126df1ab58c8e496d24485b46fc300a43c9af87bde15889",
+  "matches_reference_outputs": {
+    "sr_portrait": true,
+    "reference_crop": true,
+    "prepared_audio": true,
+    "motion": true,
+    "video": true
+  },
+  "matches_reference_noise": true,
+  "opening_comparison": {
+    "seconds": 4,
+    "frames_per_clip": 100,
+    "both_passed_full_decode": true,
+    "blend_frames": 21,
+    "first_frame_mean_absolute_rgb_difference_from_crop": {
+      "original": 15.399,
+      "anchor": 2.565
+    }
+  }
+}
